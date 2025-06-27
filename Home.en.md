@@ -43,4 +43,4 @@ Alternatively, you can get the HTML file directly from the Release.
 6. Join the café technical exchange
 7. Join the review
 ----
-[About](./other/About.en.md)|[Developer](./开发人员名单.md)
+[About](./About.en)|[Developer](./开发人员名单)
